@@ -8,7 +8,7 @@
 
 ## 1. Reserva de direitos
 
-© 2026 Letícia Awawdeh. Todos os direitos reservados sobre as contribuições originais de sua autoria. Este repositório **não** é distribuído sob licença MIT, Apache, GPL, Creative Commons ou outra licença pública de código aberto.
+© 2026  Todos os direitos reservados sobre as contribuições originais de sua autoria. Este repositório **não** é distribuído sob licença MIT, Apache, GPL, Creative Commons ou outra licença pública de código aberto.
 
 ## 2. Acesso e utilização
 
@@ -16,17 +16,8 @@ O acesso público ao repositório permite sua consulta nos limites da legislaç�
 
 Qualquer autorização adicional para usos controlados pela titular deve ser solicitada previamente e concedida **de forma expressa e por escrito**, com indicação do escopo, finalidade e condições. As permissões obrigatórias da legislação, os direitos de terceiros e as licenças já existentes sobre componentes eventualmente incorporados permanecem preservados. Esta licença não altera os direitos necessários concedidos ao GitHub pelos termos da plataforma.
 
-## 3. Crédito de autoria
 
-Em qualquer uso que exija atribuição, o nome **Letícia Awawdeh** deve ser apresentado corretamente, de maneira visível e sem falsa atribuição. Dar crédito, por si só, **não substitui** uma autorização exigida para publicar ou reutilizar o conteúdo.
-
-## 4. Artigo acadêmico — obra não incluída
-
-O artigo científico intitulado *Oficina de Processos de Software: concepção, cenários contextualizados, implementação e plano de avaliação de um protótipo web educacional* **não integra este repositório**. Nenhum ato de disponibilização do HTML, do README ou desta licença autoriza terceiros a depositar, divulgar, publicar, republicar ou distribuir o artigo, integralmente ou em partes, quando tais atos dependam de autorização dos titulares pertinentes.
-
-Eventual publicação autorizada do artigo deverá respeitar a autoria de **Letícia Awawdeh**, os créditos de coautoria quando aplicáveis e todas as condições específicas da autorização escrita. **Crédito sem autorização não libera a publicação; autorização de publicação não dispensa o crédito autoral legalmente exigido.**
-
-## 5. Proteção e medidas cabíveis
+## 3. Proteção e medidas cabíveis
 
 O uso não autorizado ou a omissão indevida dos créditos poderá motivar pedidos de cessação da utilização, correção de autoria, retirada de material e outras medidas judiciais ou extrajudiciais cabíveis, conforme as circunstâncias e a Lei brasileira nº 9.610/1998. Este documento não elimina exceções previstas em lei nem limita os direitos de coautores ou de titulares de obras de terceiros.
 
