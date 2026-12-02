@@ -2,6 +2,7 @@
 
 **Projeto:** Oficina de Processos de Software  
 **Desenvolvedora** Letícia Awawdeh  
+**Profa.** Cristiane Lana
 **Ano:** 2026  
 **Abrangência:** contribuições autorais originais da autora no `index.html` e no `README.md` deste repositório, respeitados direitos de coautoria e materiais de terceiros.
 
