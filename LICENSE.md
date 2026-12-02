@@ -1,7 +1,7 @@
 # LICENÇA DE USO RESTRITO — TODOS OS DIREITOS RESERVADOS
 
 **Projeto:** Oficina de Processos de Software  
-**Autora declarada:** Letícia Awawdeh  
+**Desenvolvedora** Letícia Awawdeh  
 **Ano:** 2026  
 **Abrangência:** contribuições autorais originais da autora no `index.html` e no `README.md` deste repositório, respeitados direitos de coautoria e materiais de terceiros.
 
